@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+     crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+   
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Lobster' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Rubik' rel='stylesheet'>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="external.js"></script>
+    <title>BOOKIZON - Library Management System</title>
+    <style>
+        * {
+            font-size: 17px;
+        }
+
+        a,
+        .nav_link {
+            color: black;
+        }
+
+        .library_name {
+            font-family: 'Lobster';
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        nav {
+            -webkit-box-shadow: 6px 9px 5px 0px rgba(212, 210, 212, 1);
+            -moz-box-shadow: 6px 9px 5px 0px rgba(212, 210, 212, 1);
+            box-shadow: 6px 9px 5px 0px rgba(212, 210, 212, 1);
+
+            color: black;
+        }
+
+        li {
+            padding: 0px 0px 0px 30px;
+        }
+
+        #col1 {
+            position: relative;
+            -webkit-animation-name: animatebottom;
+            -webkit-animation-duration: 3s;
+            animation-name: animatebottom;
+            animation-duration: 4s
+        }
+
+        #col2 {
+            position: relative;
+            -webkit-animation-name: rightanimate;
+            -webkit-animation-duration: 3s;
+            animation-name: rightanimate;
+            animation-duration: 4s
+        }
+
+        @media screen and (min-width: 602px) {
+            .about_us {
+                margin: 0px 30px 0px 30px;
+            }
+        }
+
+        @-webkit-keyframes animatebottom {
+            from {
+                left: -170px;
+                opacity: 0
+            }
+
+            to {
+                left: 0px;
+                opacity: 1
+            }
+        }
+
+        @keyframes animatebottom {
+            from {
+                left: -170px;
+                opacity: 0
+            }
+
+            to {
+                left: 0px;
+                opacity: 1
+            }
+        }
+
+        @-webkit-keyframes rightanimate {
+            from {
+                right: -170px;
+                opacity: 0
+            }
+
+            to {
+                right: 0px;
+                opacity: 1
+            }
+        }
+
+        @keyframes rightanimate {
+            from {
+                right: -170px;
+                opacity: 0
+            }
+
+            to {
+                right: 0px;
+                opacity: 1
+            }
+        }
+
+        strong {
+            font-size: 25px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="hometop"></div>
+    <nav class="navbar navbar-expand-lg bg-white text-black fixed-top">
+        <div class="container-fluid" style="font-weight: bold;">
+            <a style="color: black" class="navbar-brand" href="library_home_page.html"><img
+                    src="https://via.placeholder.com/50" alt="logo" width="50px"><strong>&nbsp;&nbsp;BOOKIZON</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a style="color: black" class="nav-link text-black active" aria-current="page"
+                            href="#home">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a style="color: black" class="nav-link text-black" href="#about">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a style="color: black" class="nav-link text-black" href="#features">FEATURES</a>
+                    </li>
+                 
+                   
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <span id="home"></span>
+
+    <div id="homesec" style="margin-top:70px;">
+        <div class="container">
+            <div class="row align-items-start" style="margin: 0px 50px 0px 0px;">
+
+                
+                 <div class="col-sm-6"  id="col1">
+                    <div><br>
+                        <img  src="https://img.freepik.com/free-vector/school-library-concept-illustration_114360-20374.jpg?t=st=1724761878~exp=1724765478~hmac=e9c6ca7d248459bf530bc3c920eaa7e29558956bd7afbdaa571600597c56e69b&w=996"
+                            width="550px" height="450px">
+                    </div>
+                </div>
+                
+                
+                <div class="col-sm-6" id="col2" > <br><br><br>
+                    <h1 style="font-size: 50px;" class="library_name">BOOKIZON</h1>
+                    <h3>Welcome To The World Of Books</h3><br>
+                    <h6>Libraries are treasure troves of knowledge. They provide access to a vast array of resources and
+                        offer a peaceful space for reading and study.</h6>
+                    <a href="login.jsp"><button class="btn btn-danger">LOGIN</button></a>
+                    <a href="register.jsp"><button class="btn btn-warning">REGISTER</button></a>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+    <span id="about"></span><br><br><br><br>
+
+    <div class="container" style="font-family: Arial, Helvetica, sans-serif" id="about">
+
+        <h1 class="mb-5 text-center btn-primary">ABOUT US</h1>
+
+        <div class="row text-center">
+            <div class="col-lg-6 col-md-12 mb-6">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="https://img.freepik.com/free-vector/library-concept-illustration_114360-11750.jpg"
+                            width="450px" height="355px" alt="library">
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6 mb-6">
+                <div class="card">
+
+                    <h6 align="left" style="margin-left: 30px;">
+                        <br>
+                        The <b>Evershine Library</b> is a <b>public library</b> that
+                        <br>
+                        <ul>
+                            <li>Provides access to a wide range of books, e-books, and other resources.</li>
+                            <li>Offers a quiet and comfortable space for reading, studying, and community events.</li>
+                            <li>Hosts various programs and activities for all age groups.</li>
+                        </ul>
+                    </h6>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br><br><br><br>
+    <span id="features"></span>
+    
+    <div class="container">
+        <h1 class="mb-5 text-center btn-primary">FEATURES</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="https://img.freepik.com/free-vector/bookstore-concept-illustration_114360-2067.jpg"
+                        class="card-img-top" alt="Library Feature 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Extensive Collection</h5>
+                        <p class="card-text">Explore a vast collection of books, including the latest releases and
+                            classic literature.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="https://img.freepik.com/free-vector/library-concept-illustration_114360-11640.jpg"
+                        class="card-img-top" alt="Library Feature 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Online Catalog</h5>
+                        <p class="card-text">Access our catalog online to search for books and reserve your favorites
+                            from home.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="https://img.freepik.com/free-vector/library-research-concept_114360-3640.jpg"
+                        class="card-img-top" alt="Library Feature 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Community Programs</h5>
+                        <p class="card-text">Participate in various programs and events, including author talks, book
+                            clubs, and workshops.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br><br><br><br>
+    <span id="footer_sec"></span>
+    <footer class="bg-dark text-center text-white">
+        <div class="container p-4">
+            <section class="mb-4">
+                <a class="btn btn-outline-light btn-floating m-1" href="https://twitter.com/" role="button">
+                    <i class="fa fa-twitter"></i>
+                </a>
+                <a class="btn btn-outline-light btn-floating m-1" href="https://facebook.com/" role="button">
+                    <i class="fa fa-facebook"></i>
+                </a>
+                <a class="btn btn-outline-light btn-floating m-1" href="https://instagram.com/" role="button">
+                    <i class="fa fa-instagram"></i>
+                </a>
+            </section>
+            <section>
+                <p>For more information, visit us at: <br> BOOKIZON<br> 123 Library Lane, Booktown, BK 45678</p>
+            </section>
+        </div>
+        <div class="text-center p-3 bg-dark">
+            © 2024 BOOKIZON
+        </div>
+    </footer>
+</body>
+
+</html>
